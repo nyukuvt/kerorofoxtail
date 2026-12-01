@@ -6,8 +6,12 @@ The unofficial translation of Keroro RPG!
 - Dani for story reference (https://tinytanpopo.tumblr.com/tagged/let%27s%20play%20keroro%20rpg/page/5)
 - Myself for smaller translations and patch creation c:
 
-## Notice
-The translations within this repo are not authorized for use in AI projects regarding keroro RPG.
+## License and Usage
+This translation is licensed under [CC BY-NC 4.0](https://creativecommons.org)
+
+Please credit myself (as Nyuku or Foxtail Studios) as well as everyone credited in this README, and provide a link back to this github when using this translation.
+While not required, I would greatly appreciate notification of usage. You can contact me on discord @nyukuvt, or create an issue in the repo.
+The translations within this repo are not authorized for use in GenAI projects regarding Keroro RPG, except when discussed with me.
 
 
 ## Translation Progress
